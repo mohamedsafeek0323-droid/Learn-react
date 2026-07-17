@@ -1,0 +1,207 @@
+/* /* body {
+    background-color: rgb(246, 243, 243);
+
+}
+
+.design {
+    width: 400px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+img {
+
+    width: 400px;
+    height: 250px;
+
+}
+
+.type {
+
+    padding: 25px;
+    margin: 0;
+
+
+}
+
+.type h3 {
+    margin: 0;
+    color: rgb(114, 112, 112);
+}
+
+
+.title {
+    margin: 0 20px;
+}
+
+.title h2 {
+    margin: 0%;
+
+
+}
+
+.detail {
+    padding: 10px 20px;
+}
+
+.detail p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.display ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0 20px;
+    margin: 10px ;
+}
+
+.display li {
+    background: #e8e8e8;
+    color: #555;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.price {
+    padding: 0 20px;
+}
+
+.old {
+
+    font-size: 22px;
+    text-decoration: line-through;
+}
+
+.new {
+    margin-top: 2px;
+    font-size: 26px
+}
+
+
+button {
+    width: calc(100% - 40px);
+    margin: 15px 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #111;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+
+
+}
+
+button:hover {
+    background-color: rgb(97, 12, 12);
+}
+
+.review {
+    display: inline-block;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.stock {
+    float: right;
+    margin-right: 20px;
+    margin-top: 8px;
+} */
+
+
+
+
+
+
+
+
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login {
+  width: 350px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.login h4 {
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.login input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+}B
+
+.login input:focus {
+  border-color: #007bff;
+}
+
+.login button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login button:hover {
+  background-color: #0056b3;
+}
+
+
+ */ .trainer-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.trainer-table th,
+.trainer-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.trainer-table th {
+  background-color: #3498db;
+  color: white;
+}
+
+.trainer-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.trainer-table tr:hover {
+  background-color: #ddd;
+}
